@@ -134,3 +134,6 @@ details p{margin:8px 0 0;color:var(--muted);font-size:15px}
   .cats{grid-template-columns:repeat(3,1fr)}
   .cat:last-child{grid-column:auto}
 }
+
+/* أسماء الشبكات في أزرار المتابعة والفوتر تفضل في سطر واحد */
+.cta .btn,.ftr .links a{white-space:nowrap}
