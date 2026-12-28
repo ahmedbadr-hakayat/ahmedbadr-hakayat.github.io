@@ -1,0 +1,18 @@
+{
+  "name": "لوّن حكايتك — كتب تلوين مخصصة",
+  "short_name": "لوّن حكايتك",
+  "description": "كتب تلوين مخصصة للأطفال: غلاف ملوّن و10 صفحات تلوين باسم طفلك وشكله، PDF على واتساب أو نسخة مطبوعة في دمنهور.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FDF7EE",
+  "theme_color": "#0F766E",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

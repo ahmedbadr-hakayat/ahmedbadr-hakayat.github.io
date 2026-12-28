@@ -140,6 +140,7 @@ footer a{color:var(--teal-2)}
   .shot{flex:0 0 44%}
 }
 </style>
+<link rel="manifest" href="manifest.json">
 </head>
 <body>
 
@@ -350,6 +351,13 @@ footer a{color:var(--teal-2)}
 
   refresh();
 })();
+</script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('sw.js', { scope: './' }).catch(function () {});
+  });
+}
 </script>
 </body>
 </html>
